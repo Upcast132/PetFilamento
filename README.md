@@ -321,8 +321,11 @@ Fijas: `R0_TERMISTOR` (100 kΩ), `T0_TERMISTOR_C` (25 °C), `BETA_TERMISTOR`
   los tramos de varias botellas.
 - **Puede que la pistola no llegue a la temperatura de formado de la tira.**
   Las pistolas de silicón están pensadas para unos 150–200 °C, y el PET suele
-  necesitar más. Por eso la prueba de la tira (paso 4 de la puesta en marcha)
-  es lo primero que hay que validar con la máquina.
+  necesitar más: los estudios de PET reciclado para impresión lo extruyen a
+  unos 225–270 °C ([revisión en Springer, 2025](https://link.springer.com/article/10.1007/s44245-025-00169-5)).
+  Esos estudios usan hojuelas en un extrusor y aquí se jala una tira, así que
+  no son comparables uno a uno. Por eso la prueba de la tira (paso 4 de la
+  puesta en marcha) es lo primero que hay que validar con la máquina.
 
 ## Roadmap
 

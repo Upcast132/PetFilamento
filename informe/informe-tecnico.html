@@ -55,8 +55,9 @@ potenciómetro. El proyecto busca reutilizar un residuo muy común y abaratar el
 colegio.</p>
 
 <h2>2. Problema y aplicabilidad</h2>
-<p>Las botellas PET son uno de los residuos plásticos más abundantes, y el filamento para impresión 3D es un gasto
-recurrente: en Ecuador un rollo de 1 kg de PETG o ABS cuesta entre <b>$20.69 y $24.02</b> (sección 6). Un club de
+<p>Las botellas PET son uno de los residuos plásticos más abundantes: en Ecuador se recolectaron casi 87 000 t de
+botellas y preformas PET en 2024, según la plataforma NPAP Ecuador (Vistazo, 2025). Además, el filamento para impresión
+3D es un gasto recurrente: en Ecuador un rollo de 1 kg de PETG o ABS cuesta entre <b>$20.69 y $24.02</b> (sección 6). Un club de
 robótica o un colegio con impresora 3D consume varios rollos al año en prototipos, piezas de práctica y repuestos.</p>
 <ul>
   <li><b>Quién lo usaría:</b> clubes de robótica, laboratorios escolares y aficionados con impresora 3D, para piezas de
@@ -267,7 +268,9 @@ prototipos, práctica y piezas no críticas.</p>
       fusible de 3 A, y el buck se ajusta a 12.0 V sin carga antes de conectar el Arduino y el driver.</li>
   <li><b>Limitaciones:</b> la velocidad lineal sube a medida que el tambor se llena, porque el radio crece, así que hay
       que bajar el potenciómetro a mano. Cada botella da un tramo corto. Puede que la pistola no alcance la temperatura
-      ideal para todos los tipos de botella.</li>
+      que necesita el PET: los estudios de PET reciclado para impresión lo extruyen a unos 225–270 °C (Springer, 2025),
+      y una pistola de silicón está pensada para unos 150–200 °C. Esos estudios usan hojuelas en un extrusor y aquí se
+      jala una tira, así que no son comparables uno a uno: la prueba de la tira (sección 7) lo decide.</li>
   <li><b>Mejora opcional, tope de temperatura:</b> ya está programada pero viene desactivada. Un termistor en la boquilla
       y un relé por el contacto normalmente cerrado cortan la pistola si se pasa de un límite, y el sistema detecta si el
       sensor se desconecta. El relé por NC hace que, si el Arduino falla, la pistola siga funcionando como una pistola
@@ -280,7 +283,9 @@ prototipos, práctica y piezas no críticas.</p>
 soportes): «Máquina para hacer Filamento PET» de 3DRODV, Creality Cloud, licencia CC BY 4.0
 (creativecommons.org/licenses/by/4.0), sin modificar.
 Enlace: https://www.crealitycloud.com/model-details/69b4bb67f6b153ff3e33209c. Firmware, documentación, análisis y caja de
-la electrónica (licencia MIT): ideas y decisiones del equipo, desarrolladas con asistencia de IA (sección 5).</p>
+la electrónica (licencia MIT): ideas y decisiones del equipo, desarrolladas con asistencia de IA (sección 5).
+<b>Fuentes de datos:</b> vistazo.com/negocios/2025-05-18-ecuador-reciclar-reducir-consumo-plastico-EN10956103 y
+link.springer.com/article/10.1007/s44245-025-00169-5.</p>
 
 </body>
 </html>
